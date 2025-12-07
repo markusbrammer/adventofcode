@@ -9,6 +9,8 @@ Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Year2023", "Year2023\Year20
 EndProject
 Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Year2024", "Year2024\Year2024.fsproj", "{4E725F55-162A-4373-B748-427A79A80F7E}"
 EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "2025", "2025\2025.fsproj", "{0697A83B-9C8B-4E29-A329-21B1F8CCAD17}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -31,5 +33,9 @@ Global
 		{4E725F55-162A-4373-B748-427A79A80F7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4E725F55-162A-4373-B748-427A79A80F7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4E725F55-162A-4373-B748-427A79A80F7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0697A83B-9C8B-4E29-A329-21B1F8CCAD17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0697A83B-9C8B-4E29-A329-21B1F8CCAD17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0697A83B-9C8B-4E29-A329-21B1F8CCAD17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0697A83B-9C8B-4E29-A329-21B1F8CCAD17}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

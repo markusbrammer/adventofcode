@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <RootNamespace>_2025</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="Day06.fsx" />
+        <None Include="Day07.fsx" />
+    </ItemGroup>
+
+</Project>
